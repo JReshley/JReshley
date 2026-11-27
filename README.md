@@ -28,13 +28,13 @@ Finance tracker for student organizations.</p>
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-experience-dark.svg"><img src="assets/label-experience-light.svg" width="111" height="28" alt="experience"></picture></p>
 
 <p><b>Full Stack Developer Intern</b><br>
-EduColor Press · 2026 to present</p>
+EduColor World · 2026 to present</p>
 
 <p><b>Junior Mission Specialist, Data &amp; Impact</b><br>
 KadaKareer · 2026 to present</p>
 
 <p><b>Finance roles</b><br>
-HAU student organizations · 2024 to 2026</p>
+HAU Student Organizations · 2024 to 2026</p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" width="88" height="8" alt=""></picture></p>
 
